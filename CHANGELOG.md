@@ -24,7 +24,6 @@ updated automatically by CI on release publish — do not edit by hand.
 ```bash
 composer require sandermuller/laravel-solana-sdk
 php artisan vendor:publish --tag=solana-sdk-config   # optional
-
 ```
 See the [README](README.md) for facade examples, transport configuration, and the queue-based confirmation flow.
 
