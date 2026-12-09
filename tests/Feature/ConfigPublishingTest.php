@@ -1,5 +1,7 @@
 <?php declare(strict_types=1);
 
+use Illuminate\Support\Facades\File;
+
 it('publishes the package config under the solana-sdk-config tag', function (): void {
     $this->artisan('vendor:publish', ['--tag' => 'solana-sdk-config'])->assertSuccessful();
 
@@ -8,7 +10,7 @@ it('publishes the package config under the solana-sdk-config tag', function (): 
     expect(file_exists($target))->toBeTrue();
 
     // Cleanup so subsequent runs are not affected.
-    @unlink($target);
+    File::delete($target);
 });
 
 it('exposes the merged config with sensible defaults', function (): void {

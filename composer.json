@@ -37,13 +37,12 @@
         "phpstan/phpstan-deprecation-rules": "^2.0.4",
         "phpstan/phpstan-phpunit": "^2.0.16",
         "phpstan/phpstan-strict-rules": "^2.0.10",
-        "rector/rector": "^2.4.1",
-        "rector/type-perfect": "^2.1.2",
+        "rector/rector": "^2.9",
         "sandermuller/package-boost": "^0.15.0",
         "spaze/phpstan-disallowed-calls": "^4.10",
         "symplify/phpstan-extensions": "^12.0.2",
         "tomasvotruba/cognitive-complexity": "^1.1",
-        "tomasvotruba/type-coverage": "^2.1"
+        "tomasvotruba/type-coverage": "^2.5"
     },
     "autoload": {
         "psr-4": {
