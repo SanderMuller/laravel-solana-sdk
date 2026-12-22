@@ -20,11 +20,8 @@ return Preset::package()
     ])
     // Pest $this->fail() in closures — PHPStan can't resolve $this to TestCase
     ->withIgnoredError(identifier: 'method.notFound', paths: ['tests/'], reportUnmatched: false)
-    ->withIgnoredError(identifier: 'staticMethod.internalClass', paths: ['tests/'], reportUnmatched: false)
-    ->withIgnoredError(identifier: 'classConstant.internalClass', paths: ['tests/'], reportUnmatched: false)
     ->withIgnoredError(identifier: 'method.nonObject', paths: ['tests/'], reportUnmatched: false)
     ->withIgnoredError(identifier: 'staticMethod.dynamicCall', paths: ['tests/'], reportUnmatched: false)
     ->withIgnoredError(identifier: 'offsetAccess.nonOffsetAccessible', paths: ['tests/'], reportUnmatched: false)
     ->withIgnoredError(identifier: 'property.nonObject', paths: ['tests/'], reportUnmatched: false)
-    ->withIgnoredError(identifier: 'property.notFound', paths: ['tests/'], reportUnmatched: false)
     ->build();
