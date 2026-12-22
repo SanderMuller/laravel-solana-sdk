@@ -1,7 +1,15 @@
 {
     "name": "sandermuller/laravel-solana-sdk",
     "description": "Laravel wrapper for sandermuller/solana-php-sdk — service provider, facades, env-driven config, and artisan commands for Solana RPC.",
-    "keywords": ["laravel", "solana", "sdk", "rpc", "blockchain", "facade", "package"],
+    "keywords": [
+        "laravel",
+        "solana",
+        "sdk",
+        "rpc",
+        "blockchain",
+        "facade",
+        "package"
+    ],
     "homepage": "https://github.com/SanderMuller/laravel-solana-sdk",
     "type": "library",
     "license": "MIT",
@@ -33,16 +41,11 @@
         "pestphp/pest": "^3.0||^4.0",
         "pestphp/pest-plugin-arch": "^3.0||^4.0",
         "pestphp/pest-plugin-laravel": "^3.0||^4.0",
-        "phpstan/extension-installer": "^1.4.3",
-        "phpstan/phpstan-deprecation-rules": "^2.0.4",
         "phpstan/phpstan-phpunit": "^2.0.16",
-        "phpstan/phpstan-strict-rules": "^2.0.10",
         "rector/rector": "^2.9",
         "sandermuller/package-boost": "^0.15.0",
-        "spaze/phpstan-disallowed-calls": "^4.10",
-        "symplify/phpstan-extensions": "^12.0.2",
-        "tomasvotruba/cognitive-complexity": "^1.1",
-        "tomasvotruba/type-coverage": "^2.5"
+        "sandermuller/phpstan-preset": "^2.4",
+        "symplify/phpstan-extensions": "^12.0.2"
     },
     "autoload": {
         "psr-4": {
