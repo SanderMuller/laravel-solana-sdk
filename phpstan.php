@@ -3,10 +3,20 @@
 use SanderMuller\PhpstanPreset\Preset;
 
 return Preset::package()
-    ->withExcludePaths(['tests/Feature/BalanceCommandTest.php'])
-    ->withPaths(['src', 'tests'])
+    ->withExcludePaths([
+        'tests/Feature/BalanceCommandTest.php',
+    ])
+    ->withPaths([
+        'src',
+        'tests',
+    ])
     ->withParameters([
-        'type_perfect' => ['narrow_param' => false, 'no_param_type_removal' => true, 'no_isset_on_object' => true, 'no_empty_on_object' => true],
+        'type_perfect' => [
+            'narrow_param' => false,
+            'no_param_type_removal' => true,
+            'no_isset_on_object' => true,
+            'no_empty_on_object' => true,
+        ],
     ])
     // Pest $this->fail() in closures — PHPStan can't resolve $this to TestCase
     ->withIgnoredError(identifier: 'method.notFound', paths: ['tests/'], reportUnmatched: false)
