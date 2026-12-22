@@ -40,7 +40,7 @@ $status    = Solana::sendAndConfirmTransaction($tx, [$payer]);
 
 ## Requirements
 
-- PHP `^8.3`
+- PHP `^8.4`
 - Laravel `^11.0 || ^12.0 || ^13.0`
 - `ext-sodium` (transitively required by the core SDK)
 

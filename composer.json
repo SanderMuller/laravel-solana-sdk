@@ -13,7 +13,7 @@
         }
     ],
     "require": {
-        "php": "^8.3",
+        "php": "^8.4",
         "sandermuller/solana-php-sdk": "^0.2.0",
         "illuminate/console": "^11.0||^12.0||^13.0",
         "illuminate/contracts": "^11.0||^12.0||^13.0",
