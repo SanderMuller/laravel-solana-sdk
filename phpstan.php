@@ -6,7 +6,6 @@ return Preset::package()
     ->withExcludePaths(['tests/Feature/BalanceCommandTest.php'])
     ->withPaths(['src', 'tests'])
     ->withParameters([
-        'type_coverage' => ['declare' => 100, 'constant' => 0],
         'type_perfect' => ['narrow_param' => false, 'no_param_type_removal' => true, 'no_isset_on_object' => true, 'no_empty_on_object' => true],
     ])
     // Pest $this->fail() in closures — PHPStan can't resolve $this to TestCase
