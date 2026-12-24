@@ -10,14 +10,6 @@ return Preset::package()
         'src',
         'tests',
     ])
-    ->withParameters([
-        'type_perfect' => [
-            'narrow_param' => false,
-            'no_param_type_removal' => true,
-            'no_isset_on_object' => true,
-            'no_empty_on_object' => true,
-        ],
-    ])
     // Pest $this->fail() in closures — PHPStan can't resolve $this to TestCase
     ->withIgnoredError(identifier: 'method.notFound', paths: ['tests/'], reportUnmatched: false)
     ->withIgnoredError(identifier: 'method.nonObject', paths: ['tests/'], reportUnmatched: false)
